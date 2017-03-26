@@ -1,3 +1,6 @@
+# Business
+- [**AI Company**](https://github.com/ml-hongkong/resources/wiki/AI-Company)
+
 # Papers / Research documents
 
 - [**Computer Vision**](https://github.com/ml-hongkong/resources/wiki/Computer-Vision)
