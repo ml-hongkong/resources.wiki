@@ -1,0 +1,1 @@
+[SoundNet: Learning Sound Representations from Unlabeled Video](https://arxiv.org/pdf/1610.09001.pdf)
