@@ -4,5 +4,5 @@
 # Papers
 
 - [**Computer Vision**](https://github.com/ml-hongkong/resources/wiki/Computer-Vision)
-- [**NLP**](https://github.com/ml-hongkong/resources/wiki/NLP)
+- [**Language / Information**](https://github.com/ml-hongkong/resources/wiki/NLP)
 - [**Sound / Music**](https://github.com/ml-hongkong/resources/wiki/Sound---Music)
