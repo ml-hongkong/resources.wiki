@@ -1,3 +1,6 @@
+## Artificial Intelligence
+- [JICAI(International Joint Conference on Artificial Intelligence)](https://ijcai.org/)
+
 ## Language / Information Processing
 - [Conll(Conference on Computational Natural Language Learning)](www.conll.org)
 - [EMNLP(Conference on Empirical Methods in Natural Language Processing)](https://www.aclweb.org/mirror/emnlp2016/)
@@ -5,5 +8,4 @@
 - [COLING(International Conference on Computational Linguistics)](http://coling2016.anlp.jp/)
 - [SIGIR(Special Interest Group on Information Retrieval)](http://sigir.org/)
 
-## Artificial Intelligence
-- [JICAI(International Joint Conference on Artificial Intelligence)](https://ijcai.org/)
+## Computer Vision
