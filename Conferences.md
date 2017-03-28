@@ -1,0 +1,1 @@
+- [JICAI International Joint Conference on Artificial Intelligence](https://ijcai.org/)
