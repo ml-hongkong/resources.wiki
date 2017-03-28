@@ -4,4 +4,4 @@
 - [Interactive Natural Language Acquisition in a
 Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [Question Answering from Unstructured Text by Retrieval and Comprehension](https://arxiv.org/pdf/1703.08885.pdf)
-- [https://www.aclweb.org/anthology/C/C16/C16-1167.pdf](https://www.aclweb.org/anthology/C/C16/C16-1167.pdf)
+- [Consensus Attention-based Neural Networks for Chinese ReadingComprehension](https://www.aclweb.org/anthology/C/C16/C16-1167.pdf)
