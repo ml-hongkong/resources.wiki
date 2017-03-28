@@ -3,3 +3,4 @@
 - [Gated-Attention Readers for Text Comprehension](https://arxiv.org/pdf/1606.01549.pdf)
 - [Interactive Natural Language Acquisition in a
 Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
+- [Question Answering from Unstructured Text by Retrieval and Comprehension](https://arxiv.org/pdf/1703.08885.pdf)
