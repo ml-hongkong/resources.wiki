@@ -1,1 +1,1 @@
-Welcome to the resources wiki!
+Please feel free to add to wiki list!
