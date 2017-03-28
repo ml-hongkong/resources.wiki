@@ -1,4 +1,4 @@
-# [Conferences](https://github.com/ml-hongkong/resources/wiki/Conferences]()
+# [Conferences](https://github.com/ml-hongkong/resources/wiki/Conferences)
 
 # Business
 - [**AI Company**](https://github.com/ml-hongkong/resources/wiki/AI-Company)
