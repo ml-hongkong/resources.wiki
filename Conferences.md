@@ -7,5 +7,6 @@
 - [ACL(Association for Computational Linguistics)](http://acl2016.org/)
 - [COLING(International Conference on Computational Linguistics)](http://coling2016.anlp.jp/)
 - [SIGIR(Special Interest Group on Information Retrieval)](http://sigir.org/)
+- [EACL(European Chapter of the Association for Computational Linguistics Valencia)](http://eacl2017.org/index.php(
 
 ## Computer Vision
