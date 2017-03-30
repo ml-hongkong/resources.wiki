@@ -1,0 +1,1 @@
+[HyperNetworks](https://arxiv.org/pdf/1609.09106.pdf)
