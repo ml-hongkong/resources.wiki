@@ -2,6 +2,7 @@
 - [小i机器人](http://www.xiaoi.com/)
 - [Wit](https://wit.ai/)
 - [微软小冰](http://www.msxiaoice.com/)
+- [Clare.ai](http://clare.ai/)
 
 ## NLP
 - [API.AI](https://www.api.ai/)
