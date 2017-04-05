@@ -3,6 +3,7 @@
 - [Wit](https://wit.ai/)
 - [微软小冰](http://www.msxiaoice.com/)
 - [Clare.ai](http://clare.ai/)
+- [Chatfuel](https://chatfuel.com/)
 
 ## NLP
 - [API.AI](https://www.api.ai/)
