@@ -14,4 +14,4 @@
 - [**AGI**](https://github.com/ml-hongkong/resources/wiki/AGI)
 
 # [Resources]
-- [**dataset**](https://github.com/ml-hongkong/resources/wiki/Dataset)
+- [**Dataset**](https://github.com/ml-hongkong/resources/wiki/Dataset)
