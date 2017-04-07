@@ -17,5 +17,6 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [Consensus Attention-based Neural Networks for Chinese Reading Comprehension](https://www.aclweb.org/anthology/C/C16/C16-1167.pdf)
 
 ## Dialogue
+- [A Neural Conversational Model](https://arxiv.org/abs/1506.05869)
 - [On-line Active Reward Learning for Policy Optimization in Spoken Dialogue Systems](https://arxiv.org/pdf/1605.07669.pdf)
 - [Deep Reinforcement Learning for Dialogue Generation](https://arxiv.org/abs/1606.01541.pdf)
