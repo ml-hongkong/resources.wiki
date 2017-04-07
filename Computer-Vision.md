@@ -5,3 +5,4 @@
 - [GAN: Generative Adversarial Networks](https://arxiv.org/abs/1406.2661)
 - [DCGAN: Semantic Image Inpainting with Perceptual and Contextual Losses](https://arxiv.org/pdf/1607.07539.pdf)
 - [BEGAN: Boundary Equilibrium Generative Adversarial Networks](https://arxiv.org/abs/1703.10717)
+- [Improved Training of Wasserstein GANs](https://arxiv.org/pdf/1704.00028.pdf)
