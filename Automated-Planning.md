@@ -1,1 +1,3 @@
+- [Playing Atari with Deep Reinforcement Learning](https://arxiv.org/pdf/1312.5602.pdf)
+- [A3C: Asynchronous Methods for Deep Reinforcement Learning](https://arxiv.org/abs/1602.01783)
 - [Neural Episodic Control](https://arxiv.org/pdf/1703.01988.pdf)
