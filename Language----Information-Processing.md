@@ -8,6 +8,10 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 ## Classification
 - [Learning to Generate Reviews and Discovering Sentiment](https://arxiv.org/pdf/1704.01444.pdf)
 
+## Dialogue
+- [Composite Task-Completion Dialogue System via
+Hierarchical Deep Reinforcement Learning](https://arxiv.org/pdf/1704.03084.pdf)
+
 ## RC
 - [A Comparative Study of Word Embeddings for Reading Comprehension](https://arxiv.org/pdf/1703.00993.pdf)
 - [A Thorough Examination of the CNN/Daily Mail Reading Comprehension Task](https://arxiv.org/pdf/1606.02858.pdf)
