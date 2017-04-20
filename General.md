@@ -1,4 +1,5 @@
 - [HyperNetworks](https://arxiv.org/pdf/1609.09106.pdf)
 - [Using Fast Weights to Attend to the Recent Past](https://arxiv.org/pdf/1610.06258.pdf)
 - [Can Active Memory Replace Attention?](https://arxiv.org/pdf/1610.08613.pdf)
+- [Extensions and Limitations of the Neural GPU](https://arxiv.org/pdf/1611.00736.pdf)
 - [Evolution Strategies](https://blog.openai.com/evolution-strategies/)
