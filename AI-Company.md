@@ -4,6 +4,7 @@
 - [微软小冰](http://www.msxiaoice.com/)
 - [Clare.ai](http://clare.ai/)
 - [Chatfuel](https://chatfuel.com/)
+- [Mycroft](https://mycroft.ai)
 
 ## NLP
 - [API.AI](https://www.api.ai/)
