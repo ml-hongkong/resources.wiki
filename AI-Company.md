@@ -2,9 +2,10 @@
 - [小i机器人](http://www.xiaoi.com/)
 - [Wit](https://wit.ai/)
 - [微软小冰](http://www.msxiaoice.com/)
-- [Clare.ai](http://clare.ai/)
+- [Clare.ai (HK)](http://clare.ai/)
 - [Chatfuel](https://chatfuel.com/)
 - [Mycroft](https://mycroft.ai)
+- [AIOI.ai (HK)](http://aioi.io/)
 
 ## NLP
 - [API.AI](https://www.api.ai/)
