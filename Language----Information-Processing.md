@@ -21,6 +21,7 @@ Hierarchical Deep Reinforcement Learning](https://arxiv.org/pdf/1704.03084.pdf)
 - [Question Answering from Unstructured Text by Retrieval and Comprehension](https://arxiv.org/pdf/1703.08885.pdf)
 - [Query-Reduction Networks for Question Answering](https://arxiv.org/abs/1606.04582)
 - [Consensus Attention-based Neural Networks for Chinese Reading Comprehension](https://www.aclweb.org/anthology/C/C16/C16-1167.pdf)
+- [Learning to Ask: Neural Question Generation for Reading Comprehension](https://arxiv.org/pdf/1705.00106.pdf)
 
 ## Dialogue
 - [A Neural Conversational Model](https://arxiv.org/abs/1506.05869)
