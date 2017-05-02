@@ -11,8 +11,8 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 
 ## Dialogue
 - [Learning to Decode for Future Success](https://arxiv.org/pdf/1701.06549.pdf)
-- [Composite Task-Completion Dialogue System via
-Hierarchical Deep Reinforcement Learning](https://arxiv.org/pdf/1704.03084.pdf)
+- [Composite Task-Completion Dialogue System via Hierarchical Deep Reinforcement Learning](https://arxiv.org/pdf/1704.03084.pdf)
+- [Not All Dialogues are Created Equal: Instance Weighting for Neural Conversational Models](https://arxiv.org/pdf/1704.08966.pdf)
 
 ## RC
 - [A Comparative Study of Word Embeddings for Reading Comprehension](https://arxiv.org/pdf/1703.00993.pdf)
