@@ -1,3 +1,6 @@
+# Text Comprehensive
+- [RACE](http://www.cs.cmu.edu/~glai1/data/race/)
+
 # TTS
 - [OpenSLR](http://www.openslr.org/12/)
 
