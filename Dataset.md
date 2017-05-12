@@ -1,6 +1,6 @@
 # Reading Comprehensive
 - [TriviaQA: Alarge Scale Dataset for Reading Comprehension and Question Answering](http://nlp.cs.washington.edu/triviaqa/)
-- [RACE](http://www.cs.cmu.edu/~glai1/data/race/)
+- [RACE: Large-scale ReAding Comprehension Dataset From Examination](http://www.cs.cmu.edu/~glai1/data/race/)
 
 # TTS
 - [OpenSLR](http://www.openslr.org/12/)
