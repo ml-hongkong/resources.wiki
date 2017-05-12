@@ -1,4 +1,5 @@
-# Text Comprehensive
+# Reading Comprehensive
+- [TriviaQA: Alarge Scale Dataset for Reading Comprehension and Question Answering](http://nlp.cs.washington.edu/triviaqa/)
 - [RACE](http://www.cs.cmu.edu/~glai1/data/race/)
 
 # TTS
