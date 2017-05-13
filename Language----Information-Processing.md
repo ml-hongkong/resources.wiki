@@ -29,3 +29,9 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [On-line Active Reward Learning for Policy Optimization in Spoken Dialogue Systems](https://arxiv.org/pdf/1605.07669.pdf)
 - [Deep Reinforcement Learning for Dialogue Generation](https://arxiv.org/abs/1606.01541.pdf)
 - [Improving Frame Semantic Parsing with Hierarchical Dialogue Encoders](https://arxiv.org/pdf/1705.03455.pdf)
+
+## Summarization
+- [A Neural Attention Model for Abstractive Sentence Summarization](https://arxiv.org/abs/1509.00685)
+- [Get To The Point: Summarization with Pointer-Generator Networks](https://arxiv.org/pdf/1704.04368.pdf)
+- [A Deep Reinforced Model for Abstractive Summarization](https://arxiv.org/pdf/1705.04304.pdf)
+- [A Deep Reinforced Model for Abstractive Summarization](https://arxiv.org/pdf/1705.04304.pdf)
