@@ -8,3 +8,4 @@
 # Object Detection / Segmentation
 - [COCO](http://mscoco.org/)
 - [PASCAL VOC](http://host.robots.ox.ac.uk/pascal/VOC/)
+- [Continuous Object Recognition](https://vlomonaco.github.io/core50/)
