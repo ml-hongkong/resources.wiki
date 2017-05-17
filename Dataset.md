@@ -2,6 +2,9 @@
 - [TriviaQA: Alarge Scale Dataset for Reading Comprehension and Question Answering](http://nlp.cs.washington.edu/triviaqa/)
 - [RACE: Large-scale ReAding Comprehension Dataset From Examination](http://www.cs.cmu.edu/~glai1/data/race/)
 
+# NLP
+- [Coarse Discourse](https://github.com/google-research-datasets/coarse-discourse)
+
 # TTS
 - [OpenSLR](http://www.openslr.org/12/)
 
