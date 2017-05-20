@@ -8,6 +8,9 @@
 - [AIOI.ai (HK)](http://aioi.io/)
 - [MindLayer.io (HK)](http://mindlayer.io)
 
+## Computer Vision
+- [EyeSight](http://www.eyesight-tech.com)
+
 ## NLP
 - [API.AI](https://www.api.ai/)
 
