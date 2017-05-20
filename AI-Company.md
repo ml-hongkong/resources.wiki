@@ -6,6 +6,7 @@
 - [Chatfuel](https://chatfuel.com/)
 - [Mycroft](https://mycroft.ai)
 - [AIOI.ai (HK)](http://aioi.io/)
+- [MindLayer.io (HK)](http://mindlayer.io)
 
 ## NLP
 - [API.AI](https://www.api.ai/)
