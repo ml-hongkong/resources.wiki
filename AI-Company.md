@@ -7,6 +7,7 @@
 - [Mycroft](https://mycroft.ai)
 - [AIOI.ai (HK)](http://aioi.io/)
 - [MindLayer.io (HK)](http://mindlayer.io)
+- [RocketBots (HK)](https://rocketbots.io/)
 
 ## Computer Vision
 - [EyeSight](http://www.eyesight-tech.com)
