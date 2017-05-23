@@ -3,3 +3,4 @@
 - [Can Active Memory Replace Attention?](https://arxiv.org/pdf/1610.08613.pdf)
 - [Extensions and Limitations of the Neural GPU](https://arxiv.org/pdf/1611.00736.pdf)
 - [Evolution Strategies](https://blog.openai.com/evolution-strategies/)
+- [Recurrent Additive Networks](https://arxiv.org/pdf/1705.07393.pdf)
