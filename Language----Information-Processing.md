@@ -42,3 +42,7 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [A Neural Attention Model for Abstractive Sentence Summarization](https://arxiv.org/abs/1509.00685)
 - [Get To The Point: Summarization with Pointer-Generator Networks](https://arxiv.org/pdf/1704.04368.pdf)
 - [A Deep Reinforced Model for Abstractive Summarization](https://arxiv.org/pdf/1705.04304.pdf)
+
+## Chinese Word Segmentation
+- [Neural Word Segmentation Learning for Chinese](https://arxiv.org/pdf/1606.04300.pdf)
+- [Fast and Accurate Neural Word Segmentation for Chinese](https://arxiv.org/pdf/1704.07047.pdf)
