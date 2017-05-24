@@ -24,6 +24,7 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [Query-Reduction Networks for Question Answering](https://arxiv.org/abs/1606.04582)
 - [Consensus Attention-based Neural Networks for Chinese Reading Comprehension](https://www.aclweb.org/anthology/C/C16/C16-1167.pdf)
 - [Learning to Ask: Neural Question Generation for Reading Comprehension](https://arxiv.org/pdf/1705.00106.pdf)
+- [TableQA: Question Answering on Tabular Data](https://arxiv.org/pdf/1705.06504.pdf)
 
 ## Dialogue
 - [A Neural Conversational Model](https://arxiv.org/abs/1506.05869)
