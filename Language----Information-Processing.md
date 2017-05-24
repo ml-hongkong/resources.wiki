@@ -16,6 +16,12 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [Composite Task-Completion Dialogue System via Hierarchical Deep Reinforcement Learning](https://arxiv.org/pdf/1704.03084.pdf)
 - [Not All Dialogues are Created Equal: Instance Weighting for Neural Conversational Models](https://arxiv.org/pdf/1704.08966.pdf)
 
+## Memory Networks
+- [End-To-End Memory Networks](https://arxiv.org/pdf/1503.08895.pdf)
+- [Ask Me Anything: Dynamic Memory Networks for Natural Language Processing](https://arxiv.org/pdf/1506.07285.pdf)
+- [DMN+ Dynamic Memory Networks for Visual and Textual Question Answering](https://arxiv.org/pdf/1603.01417.pdf)
+- [Tracking the World State with Recurrent Entity Networks](https://arxiv.org/pdf/1612.03969.pdf)
+
 ## RC
 - [A Comparative Study of Word Embeddings for Reading Comprehension](https://arxiv.org/pdf/1703.00993.pdf)
 - [A Thorough Examination of the CNN/Daily Mail Reading Comprehension Task](https://arxiv.org/pdf/1606.02858.pdf)
