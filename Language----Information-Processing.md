@@ -6,6 +6,8 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [Linguistic Knowledge as Memory for Recurrent Neural Networks](https://arxiv.org/abs/1703.02620)
 - [Improved Training of Wasserstein GANs](https://arxiv.org/pdf/1704.00028.pdf)
 - [Learning to Skim Text](https://arxiv.org/pdf/1704.06877.pdf)
+- [A Structured Self-attentive Sentence Embedding](https://arxiv.org/pdf/1703.03130.pdf)
+- [Supervised Learning of Universal Sentence Representations from Natural Language Inference Data](https://arxiv.org/pdf/1705.02364.pdf)
 
 ## Classification
 - [Learning to Generate Reviews and Discovering Sentiment](https://arxiv.org/pdf/1704.01444.pdf)
