@@ -1,3 +1,4 @@
+- [Net2Net](https://arxiv.org/pdf/1511.05641.pdf)
 - [HyperNetworks](https://arxiv.org/pdf/1609.09106.pdf)
 - [Using Fast Weights to Attend to the Recent Past](https://arxiv.org/pdf/1610.06258.pdf)
 - [Can Active Memory Replace Attention?](https://arxiv.org/pdf/1610.08613.pdf)
