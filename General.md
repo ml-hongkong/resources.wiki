@@ -1,8 +1,14 @@
+## General
 - [Net2Net](https://arxiv.org/pdf/1511.05641.pdf)
-- [HyperNetworks](https://arxiv.org/pdf/1609.09106.pdf)
-- [Using Fast Weights to Attend to the Recent Past](https://arxiv.org/pdf/1610.06258.pdf)
 - [Can Active Memory Replace Attention?](https://arxiv.org/pdf/1610.08613.pdf)
 - [Extensions and Limitations of the Neural GPU](https://arxiv.org/pdf/1611.00736.pdf)
 - [Evolution Strategies](https://blog.openai.com/evolution-strategies/)
-- [Recurrent Additive Networks](https://arxiv.org/pdf/1705.07393.pdf)
 - [A Regularized Framework for Sparse and Structured Neural Attention](https://arxiv.org/pdf/1705.07704.pdf)
+
+## Recurrent Neural Networks
+- [Recurrent Highway Networks](https://arxiv.org/pdf/1607.03474.pdf)
+- [HyperNetworks](https://arxiv.org/pdf/1609.09106.pdf)
+- [Using Fast Weights to Attend to the Recent Past](https://arxiv.org/pdf/1610.06258.pdf)
+- [Recurrent Weighted Average](https://arxiv.org/pdf/1703.01253.pdf)
+- [Recurrent Additive Networks](https://arxiv.org/pdf/1705.07393.pdf)
+
