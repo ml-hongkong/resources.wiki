@@ -4,6 +4,7 @@
 - [Extensions and Limitations of the Neural GPU](https://arxiv.org/pdf/1611.00736.pdf)
 - [Evolution Strategies](https://blog.openai.com/evolution-strategies/)
 - [A Regularized Framework for Sparse and Structured Neural Attention](https://arxiv.org/pdf/1705.07704.pdf)
+- [Concrete Dropout](https://arxiv.org/pdf/1705.07832.pdf)
 
 ## Recurrent Neural Networks
 - [On Multiplicative Integration with Recurrent Neural Networks](https://arxiv.org/pdf/1606.06630.pdf)
