@@ -9,9 +9,11 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [Learning to Skim Text](https://arxiv.org/pdf/1704.06877.pdf)
 - [Supervised Learning of Universal Sentence Representations from Natural Language Inference Data](https://arxiv.org/pdf/1705.02364.pdf)
 
-## Classification
+## Sentence Embedding/Classification
 - [A Structured Self-attentive Sentence Embedding](https://arxiv.org/pdf/1703.03130.pdf)
 - [Learning to Generate Reviews and Discovering Sentiment](https://arxiv.org/pdf/1704.01444.pdf)
+- [Jointly Learning Sentence Embeddings and Syntax
+with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 
 ## Dialogue
 - [Generating Long and Diverse Responses with Neural Conversation Models](https://arxiv.org/pdf/1701.03185.pdf)
