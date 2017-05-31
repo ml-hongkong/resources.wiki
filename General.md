@@ -6,6 +6,7 @@
 - [A Regularized Framework for Sparse and Structured Neural Attention](https://arxiv.org/pdf/1705.07704.pdf)
 
 ## Recurrent Neural Networks
+- [On Multiplicative Integration with Recurrent Neural Networks](https://arxiv.org/pdf/1606.06630.pdf)
 - [Recurrent Highway Networks](https://arxiv.org/pdf/1607.03474.pdf)
 - [HyperNetworks](https://arxiv.org/pdf/1609.09106.pdf)
 - [Using Fast Weights to Attend to the Recent Past](https://arxiv.org/pdf/1610.06258.pdf)
