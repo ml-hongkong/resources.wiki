@@ -8,6 +8,7 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [Improved Training of Wasserstein GANs](https://arxiv.org/pdf/1704.00028.pdf)
 - [Learning to Skim Text](https://arxiv.org/pdf/1704.06877.pdf)
 - [Supervised Learning of Universal Sentence Representations from Natural Language Inference Data](https://arxiv.org/pdf/1705.02364.pdf)
+- [Adversarial Generation of Natural Language](https://arxiv.org/pdf/1705.10929.pdf)
 
 ## Sentence Embedding/Classification
 - [A Structured Self-attentive Sentence Embedding](https://arxiv.org/pdf/1703.03130.pdf)
