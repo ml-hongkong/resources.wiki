@@ -15,3 +15,4 @@
 - [COCO](http://mscoco.org/)
 - [PASCAL VOC](http://host.robots.ox.ac.uk/pascal/VOC/)
 - [CORe50 Continuous Object Recognition](https://vlomonaco.github.io/core50/)
+- [Oxford Flower Datasets](http://www.robots.ox.ac.uk/~vgg/data/flowers/)
