@@ -43,6 +43,7 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 - [On-line Active Reward Learning for Policy Optimization in Spoken Dialogue Systems](https://arxiv.org/pdf/1605.07669.pdf)
 - [Deep Reinforcement Learning for Dialogue Generation](https://arxiv.org/abs/1606.01541.pdf)
 - [Improving Frame Semantic Parsing with Hierarchical Dialogue Encoders](https://arxiv.org/pdf/1705.03455.pdf)
+- [Natural Language Generation for Spoken Dialogue System using RNN Encoder-Decoder Networks](https://arxiv.org/pdf/1706.00139.pdf)
 
 ## Summarization
 - [A Neural Attention Model for Abstractive Sentence Summarization](https://arxiv.org/abs/1509.00685)
