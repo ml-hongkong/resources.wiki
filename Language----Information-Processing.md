@@ -12,7 +12,7 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [One button machine for automating feature
 engineering in relational databases](https://arxiv.org/pdf/1706.00327.pdf)
 
-## Sentence Embedding/Classification
+## Sentence Embedding / Classification
 - [A Structured Self-attentive Sentence Embedding](https://arxiv.org/pdf/1703.03130.pdf)
 - [Learning to Generate Reviews and Discovering Sentiment](https://arxiv.org/pdf/1704.01444.pdf)
 - [Jointly Learning Sentence Embeddings and Syntax
