@@ -13,4 +13,4 @@
 - [Using Fast Weights to Attend to the Recent Past](https://arxiv.org/pdf/1610.06258.pdf)
 - [Recurrent Weighted Average](https://arxiv.org/pdf/1703.01253.pdf)
 - [Recurrent Additive Networks](https://arxiv.org/pdf/1705.07393.pdf)
-
+- [Efficiently applying attention to sequential data with the Recurrent Discounted Attention unit](https://arxiv.org/pdf/1705.08480.pdf)
