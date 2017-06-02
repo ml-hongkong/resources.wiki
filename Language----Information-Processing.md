@@ -53,3 +53,6 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 ## Chinese Word Segmentation
 - [Neural Word Segmentation Learning for Chinese](https://arxiv.org/pdf/1606.04300.pdf)
 - [Fast and Accurate Neural Word Segmentation for Chinese](https://arxiv.org/pdf/1704.07047.pdf)
+
+## Word Embedding
+- [Learning to Compute Word Embeddings On the Fly](https://arxiv.org/pdf/1706.00286.pdf)
