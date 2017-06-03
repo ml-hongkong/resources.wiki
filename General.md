@@ -3,6 +3,7 @@
 - [Can Active Memory Replace Attention?](https://arxiv.org/pdf/1610.08613.pdf)
 - [Extensions and Limitations of the Neural GPU](https://arxiv.org/pdf/1611.00736.pdf)
 - [Evolution Strategies](https://blog.openai.com/evolution-strategies/)
+- [Deep Forest: Towards An Alternative to Deep Neural Networks](https://arxiv.org/pdf/1702.08835v2.pdf)
 - [A Regularized Framework for Sparse and Structured Neural Attention](https://arxiv.org/pdf/1705.07704.pdf)
 
 ## Dropout
