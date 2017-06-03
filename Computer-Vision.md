@@ -1,3 +1,6 @@
+## General
+- [DiracNets: Training Very Deep Neural Networks Without Skip-Connections](https://arxiv.org/pdf/1706.00388.pdf)
+
 ## Object Detection
 - [Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks](https://arxiv.org/abs/1506.01497)
 
