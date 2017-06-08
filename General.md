@@ -12,6 +12,7 @@
 - [Concrete Dropout](https://arxiv.org/pdf/1705.07832.pdf)
 
 ## Recurrent Neural Networks
+- [Semi-Supervised Learning with Ladder Networks](https://arxiv.org/pdf/1507.02672.pdf)
 - [On Multiplicative Integration with Recurrent Neural Networks](https://arxiv.org/pdf/1606.06630.pdf)
 - [Recurrent Highway Networks](https://arxiv.org/pdf/1607.03474.pdf)
 - [HyperNetworks](https://arxiv.org/pdf/1609.09106.pdf)
@@ -19,3 +20,4 @@
 - [Recurrent Weighted Average](https://arxiv.org/pdf/1703.01253.pdf)
 - [Recurrent Additive Networks](https://arxiv.org/pdf/1705.07393.pdf)
 - [Efficiently applying attention to sequential data with the Recurrent Discounted Attention unit](https://arxiv.org/pdf/1705.08480.pdf)
+- [Gated Recurrent Neural Tensor Network](https://arxiv.org/pdf/1706.02222.pdf)
