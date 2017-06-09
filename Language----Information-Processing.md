@@ -59,3 +59,7 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 
 ## Word Embedding
 - [Learning to Compute Word Embeddings On the Fly](https://arxiv.org/pdf/1706.00286.pdf)
+
+## Time series
+- [Variational Inference for On-line Anomaly Detection in
+High-Dimensional Time Series](https://arxiv.org/pdf/1602.07109.pdf)
