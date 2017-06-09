@@ -67,3 +67,6 @@ Chinese Social Media Text Summarization](https://arxiv.org/pdf/1706.02459.pdf)
 ## Time series
 - [Variational Inference for On-line Anomaly Detection in
 High-Dimensional Time Series](https://arxiv.org/pdf/1602.07109.pdf)
+
+### Others
+- [Content-Based Table Retrieval for Web Queries](https://arxiv.org/pdf/1706.02427.pdf)
