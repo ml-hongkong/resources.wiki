@@ -56,6 +56,8 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 ## Chinese Word Segmentation
 - [Neural Word Segmentation Learning for Chinese](https://arxiv.org/pdf/1606.04300.pdf)
 - [Transfer Learning for Low-Resource Chinese Word Segmentation with a Novel Neural Network](https://arxiv.org/pdf/1702.04488.pdf)
+- [Learning Character Representations for Chinese
+Word Segmentation](https://pdfs.semanticscholar.org/a609/803c08a07c4ef55efc17db317e357c3fd17c.pdf)
 - [Fast and Accurate Neural Word Segmentation for Chinese](https://arxiv.org/pdf/1704.07047.pdf)
 - [Improving Semantic Relevance for Sequence-to-Sequence Le
 arning of
