@@ -49,6 +49,7 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 
 ## Summarization
 - [A Neural Attention Model for Abstractive Sentence Summarization](https://arxiv.org/abs/1509.00685)
+- [CopyNet Incorporating Copying Mechanism in Sequence-to-Sequence Learning](https://arxiv.org/pdf/1603.06393.pdf)
 - [Get To The Point: Summarization with Pointer-Generator Networks](https://arxiv.org/pdf/1704.04368.pdf)
 - [A Deep Reinforced Model for Abstractive Summarization](https://arxiv.org/pdf/1705.04304.pdf)
 
@@ -56,6 +57,9 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 - [Neural Word Segmentation Learning for Chinese](https://arxiv.org/pdf/1606.04300.pdf)
 - [Transfer Learning for Low-Resource Chinese Word Segmentation with a Novel Neural Network](https://arxiv.org/pdf/1702.04488.pdf)
 - [Fast and Accurate Neural Word Segmentation for Chinese](https://arxiv.org/pdf/1704.07047.pdf)
+- [Improving Semantic Relevance for Sequence-to-Sequence Le
+arning of
+Chinese Social Media Text Summarization](https://arxiv.org/pdf/1706.02459.pdf)
 
 ## Word Embedding
 - [Learning to Compute Word Embeddings On the Fly](https://arxiv.org/pdf/1706.00286.pdf)
