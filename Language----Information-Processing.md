@@ -1,6 +1,7 @@
 ## General
 - [Generating Sentences from a Continuous Space](https://arxiv.org/pdf/1511.06349.pdf)
 - [Efficient softmax approximation for GPUs](https://arxiv.org/pdf/1609.04309.pdf)
+- [Neural Models for Sequence Chunking](https://arxiv.org/abs/1701.04027)
 - [Interactive Natural Language Acquisition in a
 Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [Machine Learning on Sequential Data Using a Recurrent Weighted Average](https://arxiv.org/abs/1703.01253)
