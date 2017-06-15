@@ -13,17 +13,14 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [One button machine for automating feature
 engineering in relational databases](https://arxiv.org/pdf/1706.00327.pdf)
 
+## Translation
+- [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
+
 ## Sentence Embedding / Classification
 - [A Structured Self-attentive Sentence Embedding](https://arxiv.org/pdf/1703.03130.pdf)
 - [Learning to Generate Reviews and Discovering Sentiment](https://arxiv.org/pdf/1704.01444.pdf)
 - [Jointly Learning Sentence Embeddings and Syntax
 with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
-
-## Dialogue
-- [Generating Long and Diverse Responses with Neural Conversation Models](https://arxiv.org/pdf/1701.03185.pdf)
-- [Learning to Decode for Future Success](https://arxiv.org/pdf/1701.06549.pdf)
-- [Composite Task-Completion Dialogue System via Hierarchical Deep Reinforcement Learning](https://arxiv.org/pdf/1704.03084.pdf)
-- [Not All Dialogues are Created Equal: Instance Weighting for Neural Conversational Models](https://arxiv.org/pdf/1704.08966.pdf)
 
 ## Memory Networks
 - [End-To-End Memory Networks](https://arxiv.org/pdf/1503.08895.pdf)
@@ -45,6 +42,10 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 - [A Neural Conversational Model](https://arxiv.org/abs/1506.05869)
 - [On-line Active Reward Learning for Policy Optimization in Spoken Dialogue Systems](https://arxiv.org/pdf/1605.07669.pdf)
 - [Deep Reinforcement Learning for Dialogue Generation](https://arxiv.org/abs/1606.01541.pdf)
+- [Generating Long and Diverse Responses with Neural Conversation Models](https://arxiv.org/pdf/1701.03185.pdf)
+- [Learning to Decode for Future Success](https://arxiv.org/pdf/1701.06549.pdf)
+- [Composite Task-Completion Dialogue System via Hierarchical Deep Reinforcement Learning](https://arxiv.org/pdf/1704.03084.pdf)
+- [Not All Dialogues are Created Equal: Instance Weighting for Neural Conversational Models](https://arxiv.org/pdf/1704.08966.pdf)
 - [Improving Frame Semantic Parsing with Hierarchical Dialogue Encoders](https://arxiv.org/pdf/1705.03455.pdf)
 - [Natural Language Generation for Spoken Dialogue System using RNN Encoder-Decoder Networks](https://arxiv.org/pdf/1706.00139.pdf)
 
