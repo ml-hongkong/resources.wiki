@@ -6,6 +6,7 @@
 - [Deep Forest: Towards An Alternative to Deep Neural Networks](https://arxiv.org/pdf/1702.08835v2.pdf)
 - [A Regularized Framework for Sparse and Structured Neural Attention](https://arxiv.org/pdf/1705.07704.pdf)
 - [Self-Normalizing Neural Networks](https://arxiv.org/pdf/1706.02515.pdf)
+- [FreezeOut: Accelerate Training by Progressively Freezing Layers](https://arxiv.org/pdf/1706.04983.pdf)
 
 ## Dropout
 - [Variational Dropout and the Local Reparameterization Trick](https://arxiv.org/pdf/1506.02557.pdf)
