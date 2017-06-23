@@ -1,6 +1,7 @@
 ## General
 - [Generating Sentences from a Continuous Space](https://arxiv.org/pdf/1511.06349.pdf)
 - [Improving Information Extraction by Acquiring External Evidence with Reinforcement Learning](https://arxiv.org/pdf/1603.07954.pdf)
+- [Using the Output Embedding to Improve Language Models](https://arxiv.org/pdf/1608.05859.pdf)
 - [Efficient softmax approximation for GPUs](https://arxiv.org/pdf/1609.04309.pdf)
 - [Neural Models for Sequence Chunking](https://arxiv.org/abs/1701.04027)
 - [Improved Variational Autoencoders for Text Modeling using Dilated Convolutions](https://arxiv.org/pdf/1702.08139.pdf)
