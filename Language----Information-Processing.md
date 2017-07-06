@@ -21,7 +21,8 @@ engineering in relational databases](https://arxiv.org/pdf/1706.00327.pdf)
 ## Translation
 - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
 
-## Sentence Embedding / Classification
+## Sentence Embedding / Classification / Matching
+- [Match-Tensor: a Deep Relevance Model for Search](https://arxiv.org/pdf/1701.07795.pdf)
 - [A Structured Self-attentive Sentence Embedding](https://arxiv.org/pdf/1703.03130.pdf)
 - [Learning to Generate Reviews and Discovering Sentiment](https://arxiv.org/pdf/1704.01444.pdf)
 - [Jointly Learning Sentence Embeddings and Syntax
