@@ -12,6 +12,8 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [Improved Training of Wasserstein GANs](https://arxiv.org/pdf/1704.00028.pdf)
 - [Learning to Skim Text](https://arxiv.org/pdf/1704.06877.pdf)
 - [Supervised Learning of Universal Sentence Representations from Natural Language Inference Data](https://arxiv.org/pdf/1705.02364.pdf)
+- [Poincaré Embeddings for Learning Hierarchical Representations](https://arxiv.org/pdf/1705.08039.pdf)
+- [Neural Embeddings of Graphs in Hyperbolic Space](https://arxiv.org/pdf/1705.10359.pdf)
 - [Adversarial Generation of Natural Language](https://arxiv.org/pdf/1705.10929.pdf)
 - [One button machine for automating feature
 engineering in relational databases](https://arxiv.org/pdf/1706.00327.pdf)
@@ -29,6 +31,7 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 - [End-To-End Memory Networks](https://arxiv.org/pdf/1503.08895.pdf)
 - [Ask Me Anything: Dynamic Memory Networks for Natural Language Processing](https://arxiv.org/pdf/1506.07285.pdf)
 - [DMN+ Dynamic Memory Networks for Visual and Textual Question Answering](https://arxiv.org/pdf/1603.01417.pdf)
+- [Hierarchical Attention Networks for Document Classification](https://www.cs.cmu.edu/~hovy/papers/16HLT-hierarchical-attention-networks.pdf)
 - [Tracking the World State with Recurrent Entity Networks](https://arxiv.org/pdf/1612.03969.pdf)
 
 ## RC
