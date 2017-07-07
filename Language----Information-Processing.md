@@ -74,8 +74,9 @@ Word Segmentation](https://pdfs.semanticscholar.org/a609/803c08a07c4ef55efc17db3
 arning of
 Chinese Social Media Text Summarization](https://arxiv.org/pdf/1706.02459.pdf)
 
-## Word Embedding
+## Embedding
 - [Learning to Compute Word Embeddings On the Fly](https://arxiv.org/pdf/1706.00286.pdf)
+- [An Empirical Evaluation of doc2vec with Practical Insights into Document Embedding Generation](https://arxiv.org/pdf/1607.05368.pdf)
 
 ## Time series
 - [Variational Inference for On-line Anomaly Detection in
