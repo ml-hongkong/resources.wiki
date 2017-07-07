@@ -27,6 +27,7 @@ engineering in relational databases](https://arxiv.org/pdf/1706.00327.pdf)
 - [Learning to Generate Reviews and Discovering Sentiment](https://arxiv.org/pdf/1704.01444.pdf)
 - [Jointly Learning Sentence Embeddings and Syntax
 with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
+- [An Attention Mechanism for Answer Selection Using a Combined Global and Local View](https://arxiv.org/pdf/1707.01378.pdf)
 
 ## Memory Networks
 - [End-To-End Memory Networks](https://arxiv.org/pdf/1503.08895.pdf)
