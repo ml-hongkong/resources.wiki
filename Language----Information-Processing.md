@@ -87,3 +87,4 @@ High-Dimensional Time Series](https://arxiv.org/pdf/1602.07109.pdf)
 ### Others
 - [Content-Based Table Retrieval for Web Queries](https://arxiv.org/pdf/1706.02427.pdf)
 - [On the Role of Text Preprocessing in Neural Network Architectures: An Evaluation Study on Text Categorization and Sentiment Analysis](https://arxiv.org/pdf/1707.01780.pdf)
+- [Joint Event Extraction via Recurrent Neural Networks](http://www.aclweb.org/anthology/N16-1034)
