@@ -13,6 +13,10 @@
 - [Dropout as a Bayesian Approximation: Representing Model Uncertainty in Deep Learning](https://arxiv.org/pdf/1506.02142.pdf)
 - [Concrete Dropout](https://arxiv.org/pdf/1705.07832.pdf)
 
+## Variational / Bayesian
+- [Improving Variational Auto-Encodersusing Householder Flow](http://www.ics.uci.edu/%7Ewelling/publications/papers/NIPSWS2016-HouseholderFlow.pdf)
+- [Multiplicative Normalizing Flows for Variational Bayesian Neural Networks](https://arxiv.org/pdf/1703.01961.pdf)
+
 ## Recurrent Neural Networks
 - [Semi-Supervised Learning with Ladder Networks](https://arxiv.org/pdf/1507.02672.pdf)
 - [On Multiplicative Integration with Recurrent Neural Networks](https://arxiv.org/pdf/1606.06630.pdf)
