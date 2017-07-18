@@ -6,6 +6,7 @@
 # NLP
 - [Coarse Discourse](https://github.com/google-research-datasets/coarse-discourse)
 - [E2E Evaluation metrics](https://github.com/tuetschek/e2e-metrics)
+- [Quasar: Datasets for Question Answering by Search and Reading](https://github.com/bdhingra/quasar)
 
 # Programming
 - [code-docstring-corpus](https://github.com/Avmb/code-docstring-corpus)
