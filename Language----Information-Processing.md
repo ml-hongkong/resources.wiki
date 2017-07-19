@@ -59,11 +59,12 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 - [Natural Language Generation for Spoken Dialogue System using RNN Encoder-Decoder Networks](https://arxiv.org/pdf/1706.00139.pdf)
 - [Sub-domain Modelling for Dialogue Managementwith Hierarchical Reinforcement Learning](https://arxiv.org/pdf/1706.06210.pdf)
 
-## Summarization
+## Summarization / Generative
 - [A Neural Attention Model for Abstractive Sentence Summarization](https://arxiv.org/abs/1509.00685)
 - [CopyNet Incorporating Copying Mechanism in Sequence-to-Sequence Learning](https://arxiv.org/pdf/1603.06393.pdf)
 - [Get To The Point: Summarization with Pointer-Generator Networks](https://arxiv.org/pdf/1704.04368.pdf)
 - [A Deep Reinforced Model for Abstractive Summarization](https://arxiv.org/pdf/1705.04304.pdf)
+- [Controlling Linguistic Style Aspects in Neural Language Generation](https://arxiv.org/pdf/1707.02633.pdf)
 
 ## Chinese Word Segmentation
 - [Neural Word Segmentation Learning for Chinese](https://arxiv.org/pdf/1606.04300.pdf)
