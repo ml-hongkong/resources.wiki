@@ -18,6 +18,9 @@ Multi-modal Recurrent Neural Architecture](https://arxiv.org/pdf/1703.08513.pdf)
 - [One button machine for automating feature
 engineering in relational databases](https://arxiv.org/pdf/1706.00327.pdf)
 
+## Language Modeling
+- [Improving Language Modeling using Densely Connected Recurrent Neural Networks](https://arxiv.org/pdf/1707.06130.pdf)
+
 ## Translation
 - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
 
