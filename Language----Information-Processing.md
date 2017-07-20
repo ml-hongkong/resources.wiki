@@ -22,6 +22,7 @@ engineering in relational databases](https://arxiv.org/pdf/1706.00327.pdf)
 - [Improving Language Modeling using Densely Connected Recurrent Neural Networks](https://arxiv.org/pdf/1707.06130.pdf)
 
 ## Translation
+- [Chunk-Based Bi-Scale Decoder for Neural Machine Translation](https://arxiv.org/pdf/1705.01452.pdf)
 - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
 
 ## Sentence Embedding / Classification / Matching
