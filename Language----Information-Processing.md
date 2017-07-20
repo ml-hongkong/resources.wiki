@@ -63,6 +63,7 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 - [Improving Frame Semantic Parsing with Hierarchical Dialogue Encoders](https://arxiv.org/pdf/1705.03455.pdf)
 - [Natural Language Generation for Spoken Dialogue System using RNN Encoder-Decoder Networks](https://arxiv.org/pdf/1706.00139.pdf)
 - [Sub-domain Modelling for Dialogue Managementwith Hierarchical Reinforcement Learning](https://arxiv.org/pdf/1706.06210.pdf)
+- [Ask the Right Questions: Active Question Reformulation with Reinforcement Learning](https://arxiv.org/pdf/1705.07830.pdf)
 
 ## Summarization / Generative
 - [A Neural Attention Model for Abstractive Sentence Summarization](https://arxiv.org/abs/1509.00685)
