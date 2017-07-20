@@ -24,6 +24,7 @@ engineering in relational databases](https://arxiv.org/pdf/1706.00327.pdf)
 ## Translation
 - [Chunk-Based Bi-Scale Decoder for Neural Machine Translation](https://arxiv.org/pdf/1705.01452.pdf)
 - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
+= [Depthwise Separable Convolutions for Neural Machine Translation](https://arxiv.org/pdf/1706.03059.pdf)
 
 ## Sentence Embedding / Classification / Matching
 - [Match-Tensor: a Deep Relevance Model for Search](https://arxiv.org/pdf/1701.07795.pdf)
