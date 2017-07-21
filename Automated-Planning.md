@@ -4,3 +4,5 @@
 - [Stochastic Neural Networks for Hierarchical Reinforcement Learning](https://arxiv.org/pdf/1704.03012)
 - [Schema Networks: Zero-shot Transfer with a Generative Causal Model of Intuitive Physics](https://www.vicarious.com/img/icml2017-schemas.pdf)
 - [Programmable Agents](https://arxiv.org/pdf/1706.06383.pdf)
+- [Reward-Balancing for Statistical Spoken Dialogue Systems using
+Multi-objective Reinforcement Learning](https://arxiv.org/pdf/1707.06299.pdf)
