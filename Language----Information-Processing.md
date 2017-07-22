@@ -64,6 +64,7 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 - [Natural Language Generation for Spoken Dialogue System using RNN Encoder-Decoder Networks](https://arxiv.org/pdf/1706.00139.pdf)
 - [Sub-domain Modelling for Dialogue Managementwith Hierarchical Reinforcement Learning](https://arxiv.org/pdf/1706.06210.pdf)
 - [Ask the Right Questions: Active Question Reformulation with Reinforcement Learning](https://arxiv.org/pdf/1705.07830.pdf)
+- [Learning to Query, Reason, and Answer Questions On Ambiguous Texts](https://web.eecs.umich.edu/~baveja/Papers/GuoICLR2017.pdf)
 
 ## Summarization / Generative
 - [A Neural Attention Model for Abstractive Sentence Summarization](https://arxiv.org/abs/1509.00685)
