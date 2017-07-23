@@ -61,6 +61,8 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 - [Generating Long and Diverse Responses with Neural Conversation Models](https://arxiv.org/pdf/1701.03185.pdf)
 - [Learning to Decode for Future Success](https://arxiv.org/pdf/1701.06549.pdf)
 - [A Knowledge-Grounded Neural Conversation Model](https://arxiv.org/pdf/1702.01932.pdf)
+- [Learning Discourse-level Diversity for Neural Dialog Models using
+Conditional Variational Autoencoders](https://arxiv.org/pdf/1703.10960.pdf)
 - [Composite Task-Completion Dialogue System via Hierarchical Deep Reinforcement Learning](https://arxiv.org/pdf/1704.03084.pdf)
 - [Not All Dialogues are Created Equal: Instance Weighting for Neural Conversational Models](https://arxiv.org/pdf/1704.08966.pdf)
 - [Improving Frame Semantic Parsing with Hierarchical Dialogue Encoders](https://arxiv.org/pdf/1705.03455.pdf)
