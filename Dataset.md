@@ -3,9 +3,14 @@
 - [RACE: Large-scale ReAding Comprehension Dataset From Examination](http://www.cs.cmu.edu/~glai1/data/race/)
 - [TriviaQA](https://github.com/mandarjoshi90/triviaqa)
 
-# NLP
+# Translation
+- OPUS[http://opus.lingfil.uu.se/]
+
+# Dialogue
 - [Coarse Discourse](https://github.com/google-research-datasets/coarse-discourse)
 - [E2E Evaluation metrics](https://github.com/tuetschek/e2e-metrics)
+
+# QA
 - [Quasar: Datasets for Question Answering by Search and Reading](https://github.com/bdhingra/quasar)
 - [WebQA](http://idl.baidu.com/WebQA.html)
 
