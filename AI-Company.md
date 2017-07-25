@@ -9,6 +9,7 @@
 - [MindLayer.io (HK)](http://mindlayer.io)
 - [RocketBots (HK)](https://rocketbots.io/)
 - [Rasa.ai](https://rasa.ai/)
+- [KITT.AI](http://kitt.ai/)
 
 ## Computer Vision
 - [EyeSight](http://www.eyesight-tech.com)
