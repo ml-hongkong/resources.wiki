@@ -9,6 +9,7 @@
 # Dialogue
 - [Coarse Discourse](https://github.com/google-research-datasets/coarse-discourse)
 - [E2E Evaluation metrics](https://github.com/tuetschek/e2e-metrics)
+- [E2E NLG Challenge](http://www.macs.hw.ac.uk/InteractionLab/E2E/)
 
 # QA
 - [Quasar: Datasets for Question Answering by Search and Reading](https://github.com/bdhingra/quasar)
