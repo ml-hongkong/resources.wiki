@@ -67,8 +67,9 @@ Conditional Variational Autoencoders](https://arxiv.org/pdf/1703.10960.pdf)
 - [Not All Dialogues are Created Equal: Instance Weighting for Neural Conversational Models](https://arxiv.org/pdf/1704.08966.pdf)
 - [Improving Frame Semantic Parsing with Hierarchical Dialogue Encoders](https://arxiv.org/pdf/1705.03455.pdf)
 - [Natural Language Generation for Spoken Dialogue System using RNN Encoder-Decoder Networks](https://arxiv.org/pdf/1706.00139.pdf)
-- [Sub-domain Modelling for Dialogue Managementwith Hierarchical Reinforcement Learning](https://arxiv.org/pdf/1706.06210.pdf)
+- [Key-Value Retrieval Networks for Task-Oriented Dialogue](https://arxiv.org/pdf/1705.05414.pdf)
 - [Ask the Right Questions: Active Question Reformulation with Reinforcement Learning](https://arxiv.org/pdf/1705.07830.pdf)
+- [Sub-domain Modelling for Dialogue Managementwith Hierarchical Reinforcement Learning](https://arxiv.org/pdf/1706.06210.pdf)
 - [Learning to Query, Reason, and Answer Questions On Ambiguous Texts](https://web.eecs.umich.edu/~baveja/Papers/GuoICLR2017.pdf)
 
 ## Summarization / Generative
