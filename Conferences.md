@@ -13,6 +13,7 @@
 - [SIGIR(Special Interest Group on Information Retrieval)](http://sigir.org/)
 - [EACL(European Chapter of the Association for Computational Linguistics Valencia)](http://eacl2017.org/index.php)
 - [SIGdial](http://www.sigdial.org/workshops/conference18/)
+- [Neu-IR](http://neu-ir.weebly.com/) workshop held at SIGIR 2017
 
 ## Computer Vision
 - [SIGGRAPH](http://s2017.siggraph.org)
