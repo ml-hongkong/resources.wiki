@@ -43,7 +43,7 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 - [Hierarchical Attention Networks for Document Classification](https://www.cs.cmu.edu/~hovy/papers/16HLT-hierarchical-attention-networks.pdf)
 - [Tracking the World State with Recurrent Entity Networks](https://arxiv.org/pdf/1612.03969.pdf)
 
-## RC
+## RC / QA
 - [A Comparative Study of Word Embeddings for Reading Comprehension](https://arxiv.org/pdf/1703.00993.pdf)
 - [A Thorough Examination of the CNN/Daily Mail Reading Comprehension Task](https://arxiv.org/pdf/1606.02858.pdf)
 - [Gated-Attention Readers for Text Comprehension](https://arxiv.org/pdf/1606.01549.pdf)
@@ -54,6 +54,7 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 - [Learning to Ask: Neural Question Generation for Reading Comprehension](https://arxiv.org/pdf/1705.00106.pdf)
 - [TableQA: Question Answering on Tabular Data](https://arxiv.org/pdf/1705.06504.pdf)
 - [Question Dependent Recurrent Entity Network for Question Answering](https://arxiv.org/pdf/1707.07922.pdf)
+- [HyperQA: Hyperbolic Embeddings for Fast and Efficient Ranking of Question Answer Pairs ](https://arxiv.org/pdf/1707.07847.pdf)
 
 ## Dialogue
 - [A Neural Conversational Model](https://arxiv.org/abs/1506.05869)
