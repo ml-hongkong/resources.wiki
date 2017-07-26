@@ -15,6 +15,9 @@
 - [Quasar: Datasets for Question Answering by Search and Reading](https://github.com/bdhingra/quasar)
 - [WebQA](http://idl.baidu.com/WebQA.html)
 
+# Information Retrieval
+- [TREC-CAR](http://trec-car.cs.unh.edu/)
+
 # Programming
 - [code-docstring-corpus](https://github.com/Avmb/code-docstring-corpus)
 
