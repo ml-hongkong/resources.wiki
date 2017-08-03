@@ -1,5 +1,6 @@
 ## Artificial Intelligence
 - [JICAI(International Joint Conference on Artificial Intelligence)](https://ijcai.org/)
+- [AAAI](http://www.aaai.org/Conferences/AAAI/aaai17.php)
 
 ## Machine Learning
 - [ICLR(International Conference on Learning Representations)](http://iclr.cc)
