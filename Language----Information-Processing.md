@@ -23,6 +23,7 @@ engineering in relational databases](https://arxiv.org/pdf/1706.00327.pdf)
 
 ## Language Modeling
 - [Improving Language Modeling using Densely Connected Recurrent Neural Networks](https://arxiv.org/pdf/1707.06130.pdf)
+- [Frustratingly Short Attention Spans in Neural Language Modeling](https://arxiv.org/pdf/1702.04521.pdf)
 
 ## Translation
 - [A Character-Level Decoder without Explicit Segmentation for Neural Machine Translation](https://arxiv.org/abs/1603.06147)
