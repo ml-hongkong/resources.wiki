@@ -6,3 +6,4 @@
 - [Programmable Agents](https://arxiv.org/pdf/1706.06383.pdf)
 - [Reward-Balancing for Statistical Spoken Dialogue Systems using
 Multi-objective Reinforcement Learning](https://arxiv.org/pdf/1707.06299.pdf)
+- [Learning how to Active Learn:A Deep Reinforcement Learning Approach](https://arxiv.org/pdf/1708.02383.pdf)
