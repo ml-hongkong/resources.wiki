@@ -1,4 +1,6 @@
 ## General
+- [Densely Connected Convolutional Networks](https://arxiv.org/pdf/1608.06993.pdf)
+- [Active Convolution: Learning the Shape of Convolution for Image Classification](https://arxiv.org/pdf/1703.09076.pdf)
 - [DiracNets: Training Very Deep Neural Networks Without Skip-Connections](https://arxiv.org/pdf/1706.00388.pdf)
 
 ## Object Detection
@@ -7,7 +9,6 @@
 ## Adversarial / Variational
 - [GAN: Generative Adversarial Networks](https://arxiv.org/abs/1406.2661)
 - [DCGAN: Semantic Image Inpainting with Perceptual and Contextual Losses](https://arxiv.org/pdf/1607.07539.pdf)
-- [Active Convolution: Learning the Shape of Convolution for Image Classification](https://arxiv.org/pdf/1703.09076.pdf)
 - [BEGAN: Boundary Equilibrium Generative Adversarial Networks](https://arxiv.org/abs/1703.10717)
 - [Improved Training of Wasserstein GANs](https://arxiv.org/pdf/1704.00028.pdf)
 
