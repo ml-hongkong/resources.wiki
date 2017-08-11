@@ -16,6 +16,7 @@
 - [SIGdial](http://www.sigdial.org/workshops/conference18/)
 - [Neu-IR](http://neu-ir.weebly.com/) workshop held at SIGIR 2017
 - [ICTIR](http://sigir.org/ictir2017/)
+- [CAIR](https://sites.google.com/view/cair-ws)
 
 ## Computer Vision
 - [SIGGRAPH](http://s2017.siggraph.org)
