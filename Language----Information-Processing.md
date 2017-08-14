@@ -122,3 +122,4 @@ High-Dimensional Time Series](https://arxiv.org/pdf/1602.07109.pdf)
 - [DocTag2Vec: An Embedding Based Multi-label Learning Approach for
 Document Tagging](https://arxiv.org/pdf/1707.04596.pdf)
 - [Integrating Lexical and Temporal Signals in Neural Ranking Models for Searching Social Media Streams](https://arxiv.org/pdf/1707.07792.pdf)
+- [Learning to Attend, Copy, and Generate for Session-Based Query Suggestion](https://arxiv.org/pdf/1708.03418.pdf)
