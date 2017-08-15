@@ -49,7 +49,7 @@ for Natural Language Inference](https://arxiv.org/pdf/1708.01353.pdf)
 - [Hierarchical Attention Networks for Document Classification](https://www.cs.cmu.edu/~hovy/papers/16HLT-hierarchical-attention-networks.pdf)
 - [Tracking the World State with Recurrent Entity Networks](https://arxiv.org/pdf/1612.03969.pdf)
 
-## RC / QA
+## RC / QA / Information Retrieval
 - [A Comparative Study of Word Embeddings for Reading Comprehension](https://arxiv.org/pdf/1703.00993.pdf)
 - [A Thorough Examination of the CNN/Daily Mail Reading Comprehension Task](https://arxiv.org/pdf/1606.02858.pdf)
 - [Gated-Attention Readers for Text Comprehension](https://arxiv.org/pdf/1606.01549.pdf)
@@ -63,6 +63,7 @@ for Natural Language Inference](https://arxiv.org/pdf/1708.01353.pdf)
 - [Learning to Ask: Neural Question Generation for Reading Comprehension](https://arxiv.org/pdf/1705.00106.pdf)
 - [TableQA: Question Answering on Tabular Data](https://arxiv.org/pdf/1705.06504.pdf)
 - [S-Net: From Answer Extraction to Answer Generation for Machine Reading Comprehension](https://arxiv.org/pdf/1706.04815.pdf)
+- [Toward Incorporation of Relevant Documents in word2vec](https://arxiv.org/pdf/1707.06598.pdf)
 - [Question Dependent Recurrent Entity Network for Question Answering](https://arxiv.org/pdf/1707.07922.pdf)
 - [HyperQA: Hyperbolic Embeddings for Fast and Efficient Ranking of Question Answer Pairs ](https://arxiv.org/pdf/1707.07847.pdf)
 
