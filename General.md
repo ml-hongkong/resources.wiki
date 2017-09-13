@@ -28,3 +28,4 @@
 - [Recurrent Additive Networks](https://arxiv.org/pdf/1705.07393.pdf)
 - [Efficiently applying attention to sequential data with the Recurrent Discounted Attention unit](https://arxiv.org/pdf/1705.08480.pdf)
 - [Gated Recurrent Neural Tensor Network](https://arxiv.org/pdf/1706.02222.pdf)
+- [Training RNNs as Fast as CNNs](https://arxiv.org/pdf/1709.02755.pdf)
