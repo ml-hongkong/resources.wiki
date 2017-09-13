@@ -7,6 +7,7 @@
 - [A Regularized Framework for Sparse and Structured Neural Attention](https://arxiv.org/pdf/1705.07704.pdf)
 - [Self-Normalizing Neural Networks](https://arxiv.org/pdf/1706.02515.pdf)
 - [FreezeOut: Accelerate Training by Progressively Freezing Layers](https://arxiv.org/pdf/1706.04983.pdf)
+- [Super-Convergence: Very Fast Training of Residual Networks Using Large Learning Rates](https://arxiv.org/pdf/1708.07120.pdf)
 
 ## Dropout
 - [Variational Dropout and the Local Reparameterization Trick](https://arxiv.org/pdf/1506.02557.pdf)
