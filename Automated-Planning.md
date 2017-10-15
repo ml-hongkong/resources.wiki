@@ -1,5 +1,5 @@
 - [Playing Atari with Deep Reinforcement Learning](https://arxiv.org/pdf/1312.5602.pdf)
-- [n Learning to Think: Algorithmic Information Theory for Novel Combinations of Reinforcement Learning Controllers and Recurrent Neural World Models](https://arxiv.org/pdf/1511.09249.pdf)
+- [In Learning to Think: Algorithmic Information Theory for Novel Combinations of Reinforcement Learning Controllers and Recurrent Neural World Models](https://arxiv.org/pdf/1511.09249.pdf)
 - [A3C: Asynchronous Methods for Deep Reinforcement Learning](https://arxiv.org/abs/1602.01783)
 - [Neural Episodic Control](https://arxiv.org/pdf/1703.01988.pdf)
 - [Stochastic Neural Networks for Hierarchical Reinforcement Learning](https://arxiv.org/pdf/1704.03012)
