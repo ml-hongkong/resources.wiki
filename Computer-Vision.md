@@ -11,6 +11,7 @@
 - [DCGAN: Semantic Image Inpainting with Perceptual and Contextual Losses](https://arxiv.org/pdf/1607.07539.pdf)
 - [BEGAN: Boundary Equilibrium Generative Adversarial Networks](https://arxiv.org/abs/1703.10717)
 - [Improved Training of Wasserstein GANs](https://arxiv.org/pdf/1704.00028.pdf)
+- [Progressive Growing of GANs for Improved Quality, Stability, and Variation](http://research.nvidia.com/sites/default/files/pubs/2017-10_Progressive-Growing-of//karras2017gan-paper.pdf)
 
 ## Visual QA
 - [Visual Question Answering with Memory-Augmented Networks](https://arxiv.org/pdf/1707.04968.pdf)
