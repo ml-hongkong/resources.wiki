@@ -2,6 +2,7 @@
 - [TriviaQA: Alarge Scale Dataset for Reading Comprehension and Question Answering](http://nlp.cs.washington.edu/triviaqa/)
 - [RACE: Large-scale ReAding Comprehension Dataset From Examination](http://www.cs.cmu.edu/~glai1/data/race/)
 - [TriviaQA](https://github.com/mandarjoshi90/triviaqa)
+- [The Argument Reasoning Comprehension Task](https://github.com/UKPLab/argument-reasoning-comprehension-task)
 
 # Translation
 - OPUS[http://opus.lingfil.uu.se/]
