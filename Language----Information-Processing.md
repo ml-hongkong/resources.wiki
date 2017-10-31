@@ -31,6 +31,7 @@ engineering in relational databases](https://arxiv.org/pdf/1706.00327.pdf)
 - [Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)
 - [Depthwise Separable Convolutions for Neural Machine Translation](https://arxiv.org/pdf/1706.03059.pdf)
 - [Confidence through Attention](https://arxiv.org/pdf/1710.03430.pdf)
+- [Unsupervised Neural Machine Translation](https://arxiv.org/pdf/1710.11041.pdf)
 
 ## Sentence Embedding / Classification / Matching
 - [Neural Semantic Encoders](https://arxiv.org/abs/1607.04315)
