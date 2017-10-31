@@ -113,6 +113,7 @@ Chinese Social Media Text Summarization](https://arxiv.org/pdf/1706.02459.pdf)
 - [Context Aware Document Embedding](https://arxiv.org/pdf/1707.01521.pdf)
 - [Neural Bag-of-Ngrams](https://www.aaai.org/ocs/index.php/AAAI/AAAI17/paper/download/14513/14079)
 - [Learning Chinese Word Representations From Glyphs Of Characters](https://arxiv.org/pdf/1708.04755.pdf)
+- [One-shot and few-shot learning of word embeddings](https://arxiv.org/pdf/1710.10280.pdf)
 
 ## Time series
 - [Variational Inference for On-line Anomaly Detection in
