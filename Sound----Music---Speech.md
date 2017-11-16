@@ -4,3 +4,4 @@
 - [Comparison of Time-Frequency Representations for Environmental Sound Classification using Convolutional Neural Networks](https://arxiv.org/pdf/1706.07156.pdf)
 - [Listening while Speaking: Speech Chain by Deep Learning](https://arxiv.org/pdf/1707.04879.pdf)
 - [Language Transfer of Audio Word2Vec: Learning Audio Segment Representations without Target Language Data](https://arxiv.org/pdf/1707.06519.pdf)
+- [Emotional End-to-End Neural Speech synthesizer](https://arxiv.org/pdf/1711.05447.pdf)
