@@ -31,3 +31,4 @@
 - [Training RNNs as Fast as CNNs](https://arxiv.org/pdf/1709.02755.pdf)
 - [Lattice Recurrent Unit:
 Improving Convergence and Statistical Efficiency for Sequence Modeling](https://arxiv.org/pdf/1710.02338.pdf)
+- [Deep Echo State Network (DeepESN): A Brief Survey](https://arxiv.org/pdf/1712.04323.pdf)
