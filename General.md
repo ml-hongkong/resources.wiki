@@ -17,6 +17,7 @@
 ## Variational / Bayesian
 - [Improving Variational Auto-Encodersusing Householder Flow](http://www.ics.uci.edu/%7Ewelling/publications/papers/NIPSWS2016-HouseholderFlow.pdf)
 - [Multiplicative Normalizing Flows for Variational Bayesian Neural Networks](https://arxiv.org/pdf/1703.01961.pdf)
+- [Variational Attention for Sequence-to-Sequence Models](https://arxiv.org/pdf/1712.08207.pdf)
 
 ## Recurrent Neural Networks
 - [Semi-Supervised Learning with Ladder Networks](https://arxiv.org/pdf/1507.02672.pdf)
