@@ -107,6 +107,7 @@ Word Segmentation](https://pdfs.semanticscholar.org/a609/803c08a07c4ef55efc17db3
 - [Improving Semantic Relevance for Sequence-to-Sequence Le
 arning of
 Chinese Social Media Text Summarization](https://arxiv.org/pdf/1706.02459.pdf)
+- [Dual Long Short-Term Memory Networks for Sub-Character Representation Learning](https://arxiv.org/pdf/1712.08841.pdf)
 
 ## Embedding
 - [An Empirical Evaluation of doc2vec with Practical Insights into Document Embedding Generation](https://arxiv.org/pdf/1607.05368.pdf)
