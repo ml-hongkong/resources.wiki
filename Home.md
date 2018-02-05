@@ -1,1 +1,1 @@
-Please feel free to update to wiki!
+Please feel free to update this wiki!
