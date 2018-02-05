@@ -70,6 +70,7 @@ for Natural Language Inference](https://arxiv.org/pdf/1708.01353.pdf)
 - [HyperQA: Hyperbolic Embeddings for Fast and Efficient Ranking of Question Answer Pairs ](https://arxiv.org/pdf/1707.07847.pdf)
 - [Globally Normalized Reader](https://arxiv.org/pdf/1709.02828.pdf)
 - [Stochastic Answer Networks for Machine Reading Comprehension](https://arxiv.org/pdf/1712.03556.pdf)
+- [Adaptive Memory Networks](https://arxiv.org/pdf/1802.00510.pdf)
 
 ## Dialogue
 - [A Neural Conversational Model](https://arxiv.org/abs/1506.05869)
