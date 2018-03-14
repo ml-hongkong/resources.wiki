@@ -9,6 +9,7 @@
 - [FreezeOut: Accelerate Training by Progressively Freezing Layers](https://arxiv.org/pdf/1706.04983.pdf)
 - [Super-Convergence: Very Fast Training of Residual Networks Using Large Learning Rates](https://arxiv.org/pdf/1708.07120.pdf)
 - [Memory-based Parameter Adaptation](https://arxiv.org/abs/1802.10542)
+- [Meta-Learning via Feature-Label Memory Network](https://arxiv.org/pdf/1710.07110.pdf)
 
 ## Dropout
 - [Variational Dropout and the Local Reparameterization Trick](https://arxiv.org/pdf/1506.02557.pdf)
