@@ -27,6 +27,7 @@ engineering in relational databases](https://arxiv.org/pdf/1706.00327.pdf)
 - [Frustratingly Short Attention Spans in Neural Language Modeling](https://arxiv.org/pdf/1702.04521.pdf)
 - [Improving Neural Language Models with a Continuous Cache](https://arxiv.org/pdf/1612.04426.pdf)
 - [Online Representation Learning in Recurrent Neural Language Models](https://arxiv.org/abs/1508.03854)
+- [Neural Lattice Language Models](https://arxiv.org/pdf/1803.05071.pdf)
 
 ## Translation
 - [A Character-Level Decoder without Explicit Segmentation for Neural Machine Translation](https://arxiv.org/abs/1603.06147)
