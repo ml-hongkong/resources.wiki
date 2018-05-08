@@ -47,6 +47,7 @@ with Unsupervised Tree-LSTMs](https://arxiv.org/pdf/1705.09189.pdf)
 - [An Attention Mechanism for Answer Selection Using a Combined Global and Local View](https://arxiv.org/pdf/1707.01378.pdf)
 - [Recurrent Neural Network-Based Sentence Encoder with Gated Attention
 for Natural Language Inference](https://arxiv.org/pdf/1708.01353.pdf)
+- [Sentence-State LSTM for Text Representation](https://arxiv.org/pdf/1805.02474.pdf)
 
 ## Memory Networks
 - [End-To-End Memory Networks](https://arxiv.org/pdf/1503.08895.pdf)
