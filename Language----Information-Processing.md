@@ -103,7 +103,7 @@ Conditional Variational Autoencoders](https://arxiv.org/pdf/1703.10960.pdf)
 - [Controlling Linguistic Style Aspects in Neural Language Generation](https://arxiv.org/pdf/1707.02633.pdf)
 - [Deep Recurrent Generative Decoder for Abstractive Text Summarization](https://arxiv.org/pdf/1708.00625.pdf)
 
-## Chinese Word Segmentation
+## Chinese Word Segmentation / NER
 - [Neural Word Segmentation Learning for Chinese](https://arxiv.org/pdf/1606.04300.pdf)
 - [Transfer Learning for Low-Resource Chinese Word Segmentation with a Novel Neural Network](https://arxiv.org/pdf/1702.04488.pdf)
 - [Learning Character Representations for Chinese
@@ -113,6 +113,7 @@ Word Segmentation](https://pdfs.semanticscholar.org/a609/803c08a07c4ef55efc17db3
 arning of
 Chinese Social Media Text Summarization](https://arxiv.org/pdf/1706.02459.pdf)
 - [Dual Long Short-Term Memory Networks for Sub-Character Representation Learning](https://arxiv.org/pdf/1712.08841.pdf)
+- [Chinese NER Using Lattice LSTM](https://arxiv.org/pdf/1805.02023.pdf)
 
 ## Embedding
 - [An Empirical Evaluation of doc2vec with Practical Insights into Document Embedding Generation](https://arxiv.org/pdf/1607.05368.pdf)
