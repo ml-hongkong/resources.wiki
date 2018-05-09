@@ -7,3 +7,4 @@
 - [Emotional End-to-End Neural Speech synthesizer](https://arxiv.org/pdf/1711.05447.pdf)
 - [Improved Regularization Techniques for End-to-End Speech Recognition@salesforce](https://arxiv.org/pdf/1712.07108.pdf)
 - [Improving End-to-End Speech Recognition with Policy Learning Yingbo@salesforce](https://arxiv.org/pdf/1712.07101.pdf)
+- [FFTNet: a Real-Time Speaker-Dependent Neural Vocoder](http://gfx.cs.princeton.edu/pubs/Jin_2018_FAR/fftnet-jin2018.pdf)
