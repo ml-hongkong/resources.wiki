@@ -129,6 +129,7 @@ Chinese Social Media Text Summarization](https://arxiv.org/pdf/1706.02459.pdf)
 High-Dimensional Time Series](https://arxiv.org/pdf/1602.07109.pdf)
 
 ### Others
+- [Numerically Grounded Language Models for Semantic Error Correction](https://arxiv.org/pdf/1608.04147.pdf)
 - [Iterative Multi-document Neural Attention for Multiple Answer Prediction](https://arxiv.org/pdf/1702.02367.pdf)
 - [Content-Based Table Retrieval for Web Queries](https://arxiv.org/pdf/1706.02427.pdf)
 - [On the Role of Text Preprocessing in Neural Network Architectures: An Evaluation Study on Text Categorization and Sentiment Analysis](https://arxiv.org/pdf/1707.01780.pdf)
