@@ -76,6 +76,7 @@ for Natural Language Inference](https://arxiv.org/pdf/1708.01353.pdf)
 - [Globally Normalized Reader](https://arxiv.org/pdf/1709.02828.pdf)
 - [Stochastic Answer Networks for Machine Reading Comprehension](https://arxiv.org/pdf/1712.03556.pdf)
 - [Adaptive Memory Networks](https://arxiv.org/pdf/1802.00510.pdf)
+- [Joint Training of Candidate Extraction and Answer Selection for Reading Comprehension](https://arxiv.org/pdf/1805.06145.pdf)
 
 ## Dialogue
 - [A Neural Conversational Model](https://arxiv.org/abs/1506.05869)
