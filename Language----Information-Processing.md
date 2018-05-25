@@ -55,6 +55,7 @@ for Natural Language Inference](https://arxiv.org/pdf/1708.01353.pdf)
 - [DMN+ Dynamic Memory Networks for Visual and Textual Question Answering](https://arxiv.org/pdf/1603.01417.pdf)
 - [Hierarchical Attention Networks for Document Classification](https://www.cs.cmu.edu/~hovy/papers/16HLT-hierarchical-attention-networks.pdf)
 - [Tracking the World State with Recurrent Entity Networks](https://arxiv.org/pdf/1612.03969.pdf)
+- [Working Memory Networks: Augmenting Memory Networks with a Relational Reasoning Module](https://arxiv.org/pdf/1805.09354.pdf)
 
 ## RC / QA / Information Retrieval
 - [A Comparative Study of Word Embeddings for Reading Comprehension](https://arxiv.org/pdf/1703.00993.pdf)
