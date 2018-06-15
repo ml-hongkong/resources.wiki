@@ -105,6 +105,7 @@ Conditional Variational Autoencoders](https://arxiv.org/pdf/1703.10960.pdf)
 - [A Deep Reinforced Model for Abstractive Summarization](https://arxiv.org/pdf/1705.04304.pdf)
 - [Controlling Linguistic Style Aspects in Neural Language Generation](https://arxiv.org/pdf/1707.02633.pdf)
 - [Deep Recurrent Generative Decoder for Abstractive Text Summarization](https://arxiv.org/pdf/1708.00625.pdf)
+- [Generating Sentences Using a Dynamic Canvas](https://arxiv.org/pdf/1806.05178.pdf)
 
 ## Chinese Word Segmentation / NER
 - [Neural Word Segmentation Learning for Chinese](https://arxiv.org/pdf/1606.04300.pdf)
